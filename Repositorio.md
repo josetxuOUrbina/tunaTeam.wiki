@@ -29,12 +29,12 @@ Documentos de referencia del equipo.
 ## Factores de conversión
 
 - Manual ICCAT:
-  - [ALB](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III ALB.pdf)
+  - [ALB](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix%204%20III%20ALB.pdf)
   - [BFT](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix_4_III_BFT_ENG.pdf)
-  - [SWO](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III_SWO.pdf)
-  - [SHK](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III_SHK.pdf)
+  - [SWO](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix%204%20III_SHK.pdf)
+  - [SHK](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix%204%20III_SHK.pdf)
 
-- [Rodriguez-Marín et al. Plos, 201](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/rodriguez_pone_2015.pdf)
+- [Rodriguez-Marín et al. Plos, 2015](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/rodriguez_pone_2015.pdf).
 -
 -
 
