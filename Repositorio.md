@@ -17,3 +17,25 @@ Documentos de referencia del equipo.
   - [Saber et al. Journal of the Marine Biological Association of the United Kingdom, 2015.](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/saber_JMarBiol_2015.pdf)
   - [Saber et al. Journal of Sea Research, 2015.](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/saber_JSeaResearch_2015.pdf)
 
+
+## Capturas accesorias (_bycatch_)
+
+-
+-
+-
+-
+
+
+## Factores de conversión
+
+- Manual ICCAT:
+  - [ALB](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III ALB.pdf)
+  - [BFT](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix_4_III_BFT_ENG.pdf)
+  - [SWO](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III_SWO.pdf)
+  - [SHK](http://www.iccat.int/Documents/SCRS/Manual/Appendices/Appendix 4 III_SHK.pdf)
+
+- [Rodriguez-Marín et al. Plos, 201](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/rodriguez_pone_2015.pdf)
+-
+-
+
+
