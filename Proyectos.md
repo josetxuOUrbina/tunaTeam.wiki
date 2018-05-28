@@ -4,10 +4,10 @@ Convocatorias y proyectos del equipo.
 
 **2017 ICCAT Call Biological Samples Collection for Growth and Maturity Studies: EU Portugal and Spain: Northeastern Atlantic and Western Mediterranean**
 
-En el marco del Programa de Investigación de Túnidos Menores de la Comisión Internacional para la Conservación del Atún Atlántico. [(ICCAT-SMTYP)](http://www.iccat.int/en/ResProgs.htm)
+En el marco del Programa de Investigación de Túnidos Menores [(ICCAT-SMTYP)](http://www.iccat.int/en/ResProgs.htm) de la Comisión Internacional para la Conservación del Atún Atlántico. 
 
 Aspectos de la biología reproductiva del bonito \[_Sarda sarda_ (Bloch, 1793) \], bacoreta \[_Euthynnus alleteratus_ (Rafinesque, 1810)\] y melva \[_Auxis rochei_ (Risso, 1810) \].
-[(Informe)](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SMT_draft_report_Saber_et_al.pdf).
+[(Informe final)](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SMT_draft_report_Saber_et_al.pdf).
 
 
 **2018 ICCAT Call Biological Samples Collection for Growth and Maturity Studies: EU Portugal and Spain: Northeastern Atlantic and Western Mediterranean**
