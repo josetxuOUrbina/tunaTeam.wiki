@@ -2,12 +2,22 @@ Convocatorias y proyectos del equipo.
 
 ## Convocatorias
 
-**ICCAT Call Biological Samples Collection for Growth and Maturity Studies: EU Portugal and Spain: Northeastern Atlantic and Western Mediterranean**
+**2017 ICCAT Call Biological Samples Collection for Growth and Maturity Studies: EU Portugal and Spain: Northeastern Atlantic and Western Mediterranean**
 
-En el marco del Programa de Investigación de Túnidos Menores de la Comisión Internacional para la Conservación del Atún Atlántico. [ICCAT-SMTYP](http://www.iccat.int/en/ResProgs.htm)
+En el marco del Programa de Investigación de Túnidos Menores de la Comisión Internacional para la Conservación del Atún Atlántico. [(ICCAT-SMTYP)](http://www.iccat.int/en/ResProgs.htm)
 
 Aspectos de la biología reproductiva del bonito \[_Sarda sarda_ (Bloch, 1793) \], bacoreta \[_Euthynnus alleteratus_ (Rafinesque, 1810)\] y melva \[_Auxis rochei_ (Risso, 1810) \].
-[Informe](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SMT_draft_report_Saber_et_al.pdf).
+[(Informe)](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SMT_draft_report_Saber_et_al.pdf).
+
+
+**2018 ICCAT Call Biological Samples Collection for Growth and Maturity Studies: EU Portugal and Spain: Northeastern Atlantic and Western Mediterranean**
+
+En el marco del Programa de Investigación de Túnidos Menores de la Comisión Internacional para la Conservación del Atún Atlántico.
+Bonito \[_Sarda sarda_ (Bloch, 1793) \], bacoreta \[_Euthynnus alleteratus_ (Rafinesque, 1810)\] y wahoo \[_Acanthocybium solandri_ (Cuvier, 1832) \].
+
+- Reproductive biology. 
+- Age and growth. 
+- Genetics study for stock differentiation. 
 
 
 * * *
@@ -16,7 +26,7 @@ Aspectos de la biología reproductiva del bonito \[_Sarda sarda_ (Bloch, 1793) \
 
 **Improving scientific advice for the conservation and management of oceanic sharks and rays**
 
-En el marco del proyecto de asesoramiento a la Unión Europea EASME/EMFF/2016/008 (Specific Contract No 1).
+En el marco del proyecto de asesoramiento a la Unión Europea __EASME/EMFF/2016/008 (Specific Contract No 1)__.
 
 EASME has commissioned the AZTI led consortium (AZTI, AGROCAMPUS, CEFAS, IEO, IPMA, IMARES, IRD, MRAG)
 for the Framework Contract EASME/EMFF/2016/008 for the _Provision of scientific advice for fisheries beyond EU waters_. 
