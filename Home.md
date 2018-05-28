@@ -15,12 +15,15 @@ María José (_Maco_) Gómez-Vives <<maco.gomez@ieo.es>>,
 David Macías <<david.macias@ieo.es>>,
 María José Meléndez <<mariajose.melendez@ieo.es>>,
 Pilar Rioja <<pilar.rioja@ieo.es>>,
-Samar Saber <<samar.saber@ieo.es>>,
+Sámar Saber <<samar.saber@ieo.es>>,
 Josetxu Ortiz de Urbina <<urbina@ieo.es>>,
 Miguel Ángel Puerto <<mapuerto@ieo.es>>
 
 # Actividades recientes
 
+- ICCAT Small tunas species group intersessional meeting.
+  - 02-06/04/2018.
+  - Sámar, Josetxu.
 - Muestreos biológicos atún rojo, _Thunnus thynus_. [Barbate](https://es.wikipedia.org/wiki/Barbate).
   - 21-24/05/2018.
   - David, Maco, María José, Miguel Ángel, Salva, Sámar. 
