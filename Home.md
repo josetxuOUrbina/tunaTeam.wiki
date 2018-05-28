@@ -28,4 +28,13 @@ Miguel Ángel Puerto <<mapuerto@ieo.es>>
   - 24/05/2018.
   - Miguel Ángel, Sámar.
 
+# Actividades futuras
+
+- ICCAT Sub-Committee on Ecosystems intersessional meeting.
+  - 04-08/06/2018.
+  - David Macías.
+- ICCAT Sharks Species Group intersessional meeting.
+  - 02-06/07/2018.
+  - Josetxu Ortiz de Urbina.
+
 
