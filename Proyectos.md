@@ -6,7 +6,7 @@ Convocatorias y proyectos del equipo.
 
 En el marco del Programa de Investigación de Túnidos Menores de la Comisión Internacional para la Conservación del Atún Atlántico. [ICCAT-SMTYP](http://www.iccat.int/en/ResProgs.htm)
 
-Aspectos de la biología reproductiva del bonito (_Sarda sarda_), bacoreta (_Euthynnus alleteratus_) y melva (_Auxis rochei_).
+Aspectos de la biología reproductiva del bonito \[_Sarda sarda_ (Bloch, 1793) \], bacoreta \[_Euthynnus alleteratus_ (Rafinesque, 1810)\] y melva \[_Auxis rochei_ (Risso, 1810) \].
 [Informe](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SMT_draft_report_Saber_et_al.pdf).
 
 
