@@ -1,4 +1,3 @@
-# Repositorio
 
 Documentos de referencia del equipo.
 
@@ -24,6 +23,17 @@ Documentos de referencia del equipo.
 -
 -
 -
+
+## Identificación de especies
+
+__Tiburones__
+  - [](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/tiburones_mediterraneo_que_necesitan_proteccion_longitude181.pdf)
+  - [](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/fiche_requins_med_a_proteger_longitude181.pdf)
+
+
+__Pequeños túnidos__
+  - [](https://github.com/josetxuOUrbina/tunaTeam/blob/master/documents/SpeciesIdenSheets_SPA.pdf)
+  -
 
 
 ## Factores de conversión
