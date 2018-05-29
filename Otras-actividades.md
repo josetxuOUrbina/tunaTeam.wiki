@@ -5,7 +5,9 @@
 
 # Prueba enlace aplicación shiny
 
-[Prueba shiny](https://josetxuourbina.shinyapps.io/shinyproba/)
+Análisis interactivo texto documento de trabajo.
+
+[Prueba shiny](https://josetxuourbina.shinyapps.io/probaShiny/)
 
 
 
